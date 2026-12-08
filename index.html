@@ -424,11 +424,14 @@ button, input, textarea, select {
   place-items: center;
 }
 
-.about-art .big-leaf {
-  font-size: 13rem;
-  opacity: .7;
-  transform: rotate(-20deg);
-  color: white;
+/* CSS ADICIONADO AQUI PARA A IMAGEM FICAR BONITA E CENTRALIZADA */
+.about-art img {
+  width: 80%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  z-index: 1;
 }
 
 .quote {
@@ -440,6 +443,7 @@ button, input, textarea, select {
   border-radius: 15px;
   padding: 17px 20px;
   font: italic 1.1rem Georgia, serif;
+  z-index: 2; /* Garante que o texto fique na frente da imagem */
 }
 
 .checks {
@@ -960,8 +964,9 @@ footer {
 
   <section class="section" id="sobre">
     <div class="container about">
+      <!-- IMAGEM ADICIONADA AQUI -->
       <div class="about-art">
-        <div class="big-leaf">❧</div>
+        <img src="logo.png" alt="Logo Ale Fabeni - Consultora de Amamentação">
         <div class="quote">“Informação acolhedora transforma dúvidas em escolhas mais seguras.”</div>
       </div>
 
@@ -977,7 +982,7 @@ footer {
           <li>Informação baseada em evidências e encaminhamento quando necessário</li>
         </ul>
 
-        <!-- LINK ALTERADO AQUI -->
+        <!-- LINK DO CANVA -->
         <a class="btn secondary" href="https://www.canva.com/design/DAGKBbyWApg/FKjJkradUqHNmdsb283f8A/view?utm_content=DAGKBbyWApg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hd245f99ef4#1" target="_blank" rel="noopener">Vamos nos conhecer ↗</a>
       </div>
     </div>
